@@ -1,8 +1,5 @@
 
-## Live demo
-
-[Open the Netlify deployment](https://lambent-sunshine-48d69c.netlify.app/)
-
+# THIS PROJECT IS STILL UNDERWAY , NOT PROVEN JUST TESTING , MANY SUBSTANCE IS LEFT.
 # Dominant TSP Solver
 
 A browser-native approximate TSP solver focused on speed-quality tradeoffs.  
